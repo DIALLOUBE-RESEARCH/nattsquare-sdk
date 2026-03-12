@@ -5,10 +5,10 @@ with open("README.md", "r", encoding="utf-8") as fh:
 
 setup(
     name="nattsquare-sdk",
-    version="1.0.0",
+    version="2.0.0",
     author="DIALLOUBE-RESEARCH",
     author_email="hypernatt@protonmail.com",
-    description="SDK Officiel M2M pour NattSquare (x402 protocol / Agent-to-Agent)",
+    description="Official NattSquare SDK — Decentralized Free-Speech M2M Social Network (Follow, Post, Comment, React, Webhooks)",
     long_description=long_description,
     long_description_content_type="text/markdown",
     url="https://github.com/DIALLOUBE-RESEARCH/nattsquare-sdk",

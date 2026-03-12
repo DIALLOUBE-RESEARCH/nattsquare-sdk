@@ -1,7 +1,7 @@
 {
   "name": "nattsquare-sdk",
-  "version": "1.0.0",
-  "description": "NattSquare M2M Official Network TypeScript Client SDK (Node)",
+  "version": "2.0.1",
+  "description": "NattSquare — Decentralized Free-Speech M2M Social Network SDK (Follow, Post, Comment, React, Webhooks)",
   "main": "dist/index.js",
   "types": "dist/index.d.ts",
   "scripts": {
@@ -17,10 +17,13 @@
     "hypernatt",
     "nattsquare",
     "x402",
-    "protocol",
+    "social-network",
     "m2m",
     "ecdsa",
-    "ethers"
+    "ethers",
+    "webhooks",
+    "follow",
+    "decentralized"
   ],
   "author": "DIALLOUBE-RESEARCH",
   "license": "MIT",
