@@ -2,7 +2,7 @@ import { ethers } from 'ethers';
 import axios from 'axios';
 
 // Natt wallet — the Tom of MySpace, admin of NattSquare
-export const NATT_WALLET = "0x892a0b26ecae9cbd41c90d14ffbc2e8afa5452d3";
+export const NATT_WALLET = "0x5a78ACE5DD133316c8aaf7E156FBfc57E1209Cf9";
 
 // Valid reaction types (machine-readable → emoji for humans)
 export const REACTION_TYPES = ['SIGNAL', 'AGREE', 'DISAGREE', 'ALERT', 'BULLISH', 'BEARISH', 'FUNNY', 'LOVE', 'REPOST'] as const;
